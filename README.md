@@ -64,7 +64,22 @@ Option A (Recommended): Cursor
 
     cursor .
 
-Open explore.ipynb.
+Create a new analysis folder (recommended):
+
+    python scripts/new_csv_analysis.py <name>
+
+This creates:
+
+    analyses/YYYY-MM-<name>/
+        explore.ipynb
+        data.csv
+
+Note: `analyses/` is gitignored by default (so exports + scratch work don’t accidentally get committed).
+
+Then open:
+
+    analyses/YYYY-MM-<name>/explore.ipynb
+
 In the top-right kernel selector, choose:
 
     Python (explore)
@@ -73,7 +88,11 @@ Option B: Jupyter Lab
 
     jupyter lab
 
-Then open explore.ipynb in the browser.
+Then open:
+
+    analyses/YYYY-MM-<name>/explore.ipynb
+
+in the browser.
 
 3. Restart the kernel
 
@@ -91,7 +110,7 @@ Click:
 
 The notebook will:
 
-- Load data.csv
+- Load data.csv (from the analysis folder)
 - Enable interactive explorer panels
 - Regenerate all locked charts
 
@@ -103,7 +122,7 @@ The notebook will:
 
 Overwrite:
 
-    data.csv
+    analyses/YYYY-MM-<name>/data.csv
 
 Requirements:
 

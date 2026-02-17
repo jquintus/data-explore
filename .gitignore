@@ -1,0 +1,15 @@
+.DS_Store
+.ipynb_checkpoints/
+
+# Local analysis runs (generated via scripts/new_csv_analysis.py)
+analyses/*
+!analyses/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.idea/
