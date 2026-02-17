@@ -5,7 +5,6 @@
   "useGitignore": true,
   "allowCompoundWords": true,
   "ignorePaths": [
-    "analyses/**",
     "**/.ipynb_checkpoints/**",
     "**/__pycache__/**",
     ".venv/**",

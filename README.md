@@ -74,7 +74,7 @@ This creates:
         explore.ipynb
         data.csv
 
-Note: `analyses/` is gitignored by default (so exports + scratch work don’t accidentally get committed).
+Commit `analyses/` folders if you want full reproducibility (notebook + CSV). If your CSVs are huge or sensitive, consider keeping the notebook committed but storing the CSV elsewhere (or using Git LFS / a private repo).
 
 Then open:
 
