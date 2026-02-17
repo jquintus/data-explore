@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  "language": "en",
+  "useGitignore": true,
+  "allowCompoundWords": true,
+  "ignorePaths": [
+    "analyses/**",
+    "**/.ipynb_checkpoints/**",
+    "**/__pycache__/**",
+    ".venv/**",
+    "venv/**",
+    ".idea/**"
+  ],
+  "words": [
+    "conda",
+    "Datetime",
+    "Grouper",
+    "ipykernel",
+    "ipynb",
+    "ipywidgets",
+    "Jupyter",
+    "JupyterLab",
+    "Miniconda",
+    "mm",
+    "nbstripout",
+    "pandas",
+    "plotly",
+    "pycache",
+    "yyyy"
+  ]
+}
